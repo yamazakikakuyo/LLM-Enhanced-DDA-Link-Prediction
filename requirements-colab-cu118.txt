@@ -1,0 +1,8 @@
+# Recorded package pins for Colab runtime 2026.07, CPython 3.12 on Linux x86-64.
+# Supply DGL via the official cu118 index or the local wheel as shown in README.md.
+--extra-index-url https://download.pytorch.org/whl/cu118
+--find-links https://data.dgl.ai/wheels/torch-2.3/cu118/repo.html
+torch==2.3.1+cu118
+dgl==2.4.0+cu118
+torchdata==0.8.0
+rdkit==2024.3.1
