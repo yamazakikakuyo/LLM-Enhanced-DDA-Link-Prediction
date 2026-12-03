@@ -21,7 +21,11 @@ def _path(variable, default):
 
 
 ASSETS = _path('LLM_DDA_ASSETS_DIR', ROOT / 'assets')
-LLMDDA_ROOT = _path('LLM_DDA_LLMDDA_ROOT', ASSETS / 'llm_dda')
+_baseline_checkout = ASSETS / 'llm_dda'
+LLMDDA_ROOT = _path(
+    'LLM_DDA_LLMDDA_ROOT',
+    _baseline_checkout if _baseline_checkout.is_dir() else ASSETS / 'baseline',
+)
 DATA_DIR = LLMDDA_ROOT / 'data'
 REFERENCE_DIR = LLMDDA_ROOT / 'feat'
 DESCRIPTIONS_DIR = ASSETS / 'descriptions'

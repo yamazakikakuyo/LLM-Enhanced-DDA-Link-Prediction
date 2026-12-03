@@ -1,13 +1,10 @@
-# Local data, model inputs, and generated results
-/assets/
+# Local data and experiment outputs
 /outputs/
+/result/
 /packages/
 /reference/
 /references/
 /private/
-/FINAL_INTEGRATION_PLAN.md
-/FINAL_AUDIT_REPORT.md
-/PUBLICATION_CHECKLIST.md
 *.zip
 *.tar
 *.tar.gz
@@ -23,6 +20,45 @@
 *.npz
 *.safetensors
 *.log
+
+# Tracked experiment inputs
+/assets/**
+!/assets/manifest.csv
+!/assets/baseline_manifest.csv
+!/assets/baseline/
+!/assets/baseline/data/
+!/assets/baseline/data/[BbCcFfRr]dataset/
+!/assets/baseline/data/[BbCcFfRr]dataset/drug.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/disease.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/drug_dis.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/drug_sim.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/dis_sim.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/drug_desc.csv
+!/assets/baseline/data/[BbCcFfRr]dataset/desease_desc.csv
+!/assets/baseline/data/Bdataset/protein_disease.csv
+!/assets/baseline/feat/
+!/assets/baseline/feat/[BbCcFfRr]dataset/
+!/assets/baseline/feat/[BbCcFfRr]dataset/BERT_*_emb.pkl
+!/assets/baseline/feat/[BbCcFfRr]dataset/LLM_*_emb.pkl
+!/assets/descriptions/
+!/assets/descriptions/gpt-4o-2024-08-06/
+!/assets/descriptions/gpt-4o-2024-08-06/text_generation_*.pkl
+!/assets/embeddings/
+!/assets/embeddings/*/
+!/assets/embeddings/*/*/
+!/assets/embeddings/*/*/[BbCcFfRr]dataset/
+!/assets/embeddings/*/*/[BbCcFfRr]dataset/LLM_new_*_emb.pkl
+
+# Local documentation and CPU validation
+/CHANGELOG.md
+/VALIDATION_REPORT.md
+/FINAL_INTEGRATION_PLAN.md
+/FINAL_AUDIT_REPORT.md
+/PUBLICATION_CHECKLIST.md
+/docs/
+/requirements-colab-cu118.txt
+/requirements-cpu.txt
+/scripts/validate_repository.py
 
 # Python and notebook environments
 .venv/

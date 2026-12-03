@@ -1,0 +1,3 @@
+assets/baseline/** -text
+assets/descriptions/** -text
+assets/embeddings/** -text
