@@ -4,7 +4,7 @@ Code and experiment inputs for *Leveraging Large Language Model Embeddings For N
 
 ## Colab setup
 
-The author-confirmed environment used Google Colab `2026.07` with an NVIDIA Tesla T4 GPU (16 GB VRAM). The `requirements.txt` pins PyTorch `2.3.1+cu118`, DGL `2.4.0+cu118`, TorchData `0.8.0`, and RDKit `2024.3.1`. The DGL wheel requires CPython 3.12 on glibc-based Linux x86-64 and matches the PyTorch CUDA 11.8 build. [Colab runtime catalog](https://research.google.com/colaboratory/runtime-version-faq.html)
+The environment used Google Colab `2026.07` with an NVIDIA Tesla T4 GPU (16 GB VRAM). The `requirements.txt` pins PyTorch `2.3.1+cu118`, DGL `2.4.0+cu118`, TorchData `0.8.0`, and RDKit `2024.3.1`. The DGL wheel requires CPython 3.12 on glibc-based Linux x86-64 and matches the PyTorch CUDA 11.8 build. [Colab runtime catalog](https://research.google.com/colaboratory/runtime-version-faq.html)
 
 Clone or download the repository. Run one of the following commands from its root. In a Colab notebook, use `%cd` to set the working directory and `%%bash` to run the installation block.
 
